@@ -1,0 +1,57 @@
+[
+  {
+    "path": "assets/01-engineering.webp",
+    "sha256": "4fcf26762528360389c5fbaa6672bb27997469be303825d900ae2f2ba868664a",
+    "bytes": 1663918
+  },
+  {
+    "path": "assets/02-security.webp",
+    "sha256": "01086f2a103b6ac1af5e1e62a803375f59413ea3729dce36dfcb1360a1bace83",
+    "bytes": 1865176
+  },
+  {
+    "path": "assets/03-intelligence.webp",
+    "sha256": "aaadf53c4561848ed846531439bd105e544f1ab448b006f746d9d561aa0dc088",
+    "bytes": 1939566
+  },
+  {
+    "path": "assets/04-experience.webp",
+    "sha256": "18251d397487c4862153e44b0e44553c64464dc3c4cba8407ccf1ec11428aefa",
+    "bytes": 1713530
+  },
+  {
+    "path": "assets/05-products.webp",
+    "sha256": "621c2a0d39bd0419d58508cc24d776f0fefd154852081d950909c2478f8f0894",
+    "bytes": 1538814
+  },
+  {
+    "path": "assets/06-research.webp",
+    "sha256": "a963c4a37605075009b57f1c19ee3830d1b3b10cff194335110e2a1f17f6aa55",
+    "bytes": 1704238
+  },
+  {
+    "path": "assets/07-engineering-detail.webp",
+    "sha256": "f449509e32952bb07ff829d4199d8b266c57f25e096986ca10993ce89a714c34",
+    "bytes": 1524546
+  },
+  {
+    "path": "assets/08-forensics.webp",
+    "sha256": "03cbcc0b8e0a53b4eff59302d2af0cfe389b25654fe476377c182e1e1149c8b8",
+    "bytes": 1799220
+  },
+  {
+    "path": "assets/10-human-technology.webp",
+    "sha256": "e3841a396e91abcf39b25efbf681f02dcccd8b5513f11ea259cf7ad24c827510",
+    "bytes": 1426990
+  },
+  {
+    "path": "assets/11-studio.webp",
+    "sha256": "5a97dd5c5cd8025524aa01a0b7c44bd9a089d52f85b97642ecefdcda063525a2",
+    "bytes": 1752790
+  },
+  {
+    "path": "assets/12-closing.webp",
+    "sha256": "49e0927cd45b06162f83561a85e883ffe65c6cded202dfacae58b20576552555",
+    "bytes": 1821548
+  }
+]

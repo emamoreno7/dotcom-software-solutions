@@ -14,19 +14,17 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v3
 
-      - name: Setup Node
-        uses: actions/setup-node@v3
-        with:
-          node-version: 18
-
-      - name: Install dependencies
-        run: npm install
-
-      - name: Build
-        run: npm run build
+      - name: Validate DOTCOM V5.0 release
+        run: |
+          sha256sum -c website-v5-integrity.sha256
+          test -f website-v5/index.html
+          test -f website-v5/.nojekyll
+          test "$(cat website-v5/CNAME)" = "bydotcom.com"
+          test -f website-v5/release.json
 
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist
+          publish_dir: ./website-v5
+          cname: bydotcom.com
