@@ -68,7 +68,7 @@ def fetch(url, limit=2_000_000, agent=AGENT):
         return response.geturl(), response.status, response.headers, response.read(limit)
 
 def noindex(text):
-    return bool(re.search(r"(?i)(?:^|[\\s,:;])(?:noindex|none)(?:$|[\\s,;])", text))
+    return bool(re.search(r"(?i)(?:^|[\s,:;])(?:noindex|none)(?:$|[\s,;])", text))
 
 def page_check(url):
     final, status, headers, data = fetch(url)
