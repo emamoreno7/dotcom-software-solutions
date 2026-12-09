@@ -1,75 +1,136 @@
-<?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://bydotcom.com/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://bydotcom.com/assets/01-engineering.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://bydotcom.com/en/products/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://bydotcom.com/assets/05-products.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://bydotcom.com/en/products/autopilot/</loc>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/autopilot-mission.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://bydotcom.com/en/products/beauty/</loc>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/beauty-home.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://bydotcom.com/en/products/cyber-ai/</loc>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/cyber-concept.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://bydotcom.com/en/products/dotcom-os/</loc>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/os-concept.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://bydotcom.com/en/products/fitness/</loc>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/fitness-studio.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://bydotcom.com/en/products/repository-auditor/</loc>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/repo-overview.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://bydotcom.com/en/products/retail/</loc>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/retail-home.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://bydotcom.com/en/products/sentinel/</loc>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/sentinel-soc.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bydotcom.com/en/services/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://bydotcom.com/assets/01-engineering.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://bydotcom.com/engineering/</loc>
+    <image:image><image:loc>https://bydotcom.com/assets/01-engineering.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://bydotcom.com/experience/</loc>
+    <image:image><image:loc>https://bydotcom.com/assets/04-experience.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bydotcom.com/insights/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://bydotcom.com/assets/06-research.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bydotcom.com/insights/agentes-ia-automatizacion-control/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/autopilot-mission.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bydotcom.com/insights/auditoria-software-evidencias/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/repo-graph.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bydotcom.com/insights/importacion-inteligente-retail/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/retail-home.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bydotcom.com/insights/rentabilidad-centros-estetica/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/beauty-pricing.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://bydotcom.com/intelligence/</loc>
+    <image:image><image:loc>https://bydotcom.com/assets/03-intelligence.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://bydotcom.com/products/</loc>
+    <image:image><image:loc>https://bydotcom.com/assets/05-products.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://bydotcom.com/products/autopilot/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/autopilot-mission.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://bydotcom.com/products/beauty/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/beauty-home.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://bydotcom.com/products/cyber-ai/</loc>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/cyber-concept.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://bydotcom.com/products/dotcom-os/</loc>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/os-concept.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://bydotcom.com/products/fitness/</loc>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/fitness-studio.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://bydotcom.com/products/repository-auditor/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/repo-overview.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://bydotcom.com/products/retail/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/retail-home.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://bydotcom.com/products/sentinel/</loc>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/sentinel-soc.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://bydotcom.com/research/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://bydotcom.com/assets/06-research.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://bydotcom.com/security/</loc>
+    <image:image><image:loc>https://bydotcom.com/assets/02-security.webp</image:loc></image:image>
   </url>
 </urlset>
