@@ -133,4 +133,29 @@
     <loc>https://bydotcom.com/security/</loc>
     <image:image><image:loc>https://bydotcom.com/assets/02-security.webp</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://bydotcom.com/en/insights/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://bydotcom.com/assets/06-research.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bydotcom.com/en/insights/ai-retail-document-intake/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/retail-home.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bydotcom.com/en/insights/beauty-treatment-profitability/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/beauty-pricing.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bydotcom.com/en/insights/evidence-based-software-audit/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/repo-graph.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://bydotcom.com/en/insights/controlled-ai-agents/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <image:image><image:loc>https://bydotcom.com/assets/portfolio/autopilot-mission.webp</image:loc></image:image>
+  </url>
 </urlset>
