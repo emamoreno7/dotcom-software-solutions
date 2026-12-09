@@ -1,0 +1,26 @@
+name: Public discovery audit
+on:
+  workflow_run:
+    workflows: [Deploy to GitHub Pages]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '20 13 * * 1'
+permissions:
+  contents: read
+concurrency:
+  group: dotcom-public-discovery-audit
+  cancel-in-progress: true
+jobs:
+  public-audit:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push' && github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          persist-credentials: false
+      - name: Audit public pages, images, robots and canonical host
+        run: python3 scripts/dotcom_discovery_audit.py
