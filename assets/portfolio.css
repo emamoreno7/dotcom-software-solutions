@@ -19,3 +19,15 @@
 
 .java51::before{content:"";position:absolute;inset:-24px;background:center/cover no-repeat url('/assets/portfolio/java-qa-wide.webp');filter:blur(28px) brightness(.4);pointer-events:none;}
 @media(max-aspect-ratio:1/1){.java51::before{background-image:url('/assets/portfolio/java-qa-portrait.webp');}}
+
+/* Search Intelligence beta */
+.dcSearchBeta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;text-decoration:none;color:#f6efe4;background:#141517;border:1px solid #80694b;padding:18px 20px;margin:0 0 24px;border-radius:12px;font:500 16px/1.4 system-ui}
+.dcSearchBeta:hover,.dcSearchBeta:focus-visible{border-color:#edc58c;color:#fff}
+.dcSearchBeta b{color:#edc58c;font:600 11px system-ui;letter-spacing:.12em}
+.dcSearchBeta small{margin-left:auto;color:#ded5c7}
+#dcProductMenu{position:fixed;inset:auto;margin:0;background:#101114;color:white;border:1px solid #514636;border-radius:15px;width:min(370px,94vw);padding:12px;box-sizing:border-box;box-shadow:0 18px 50px #0009}
+#dcProductMenu .dcSearchBeta{margin:0 0 10px}
+#dcProductMenu>a:last-child{display:block;padding:10px;color:#eee;font:14px system-ui}
+.headright a[href="#products"]{display:inline-flex!important}
+.headright a[aria-controls="dcProductMenu"]::after{content:" ▾";color:#dcb57e;margin-left:4px}
+@media(max-width:460px){header .brandType48{display:none!important}header .headright{gap:9px}header .brand48{min-width:0!important;width:auto!important}}
