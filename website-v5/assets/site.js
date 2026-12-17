@@ -103,4 +103,27 @@ let artEpoch50=0;const basePreview50=showPreview;showPreview=function(i){const c
 const project50=window.dotcomProject;window.dotcomProject=(panels,camera,stage,T,selected,phase)=>{project50(panels,camera,stage,T,selected,phase);if(!hero.classList.contains('artReady50')||selected!==hoverIndex)hero.classList.remove('beamReady45')};
 // Only on the served site: expose independent, static, crawlable division documents.
 const routes50=['engineering','security','intelligence','experience','products','research'];const served50=document.documentElement.dataset.production==='true';
-function finish50(){const es=lang==='es';const links=$('discovery').querySelector('.section-links');if(links){$('sendEmail').textContent=es?'Preparar correo ↗':'Prepare email ↗';$('sendWA').textContent=es?'Abrir WhatsApp ↗':'Open WhatsApp ↗'}const portfolio=document.querySelectorAll('.product48');portfolio.forEach(item=>{if(item.querySelector('.product50note'))return;const n=el47('p','product50note');n.textContent=es?'Presentación pública de la interfaz pendiente.':'Public interface preview pending.';item.lastElementChild.append(n)});if(served50){destinations.forEach((id,i)=>{const target=$(id);const copy=target.querySelector('.copy,.sceneCopy47');if(copy&&!copy.querySelector('.route50link')){const a=el47('a','route50link');a.href='/'+routes50[i]+'/';a.textContent=es?'Página de la división ↗':'Division page ↗';copy.append(a)}});let foot=document.querySelector('.footer50routes');if(!foot){foot=el47('nav','footer50routes');foot.setAttribute('aria-label','Technology divisions');document.querySelector('footer').append(foot)}foot.replaceChildren(...routes50.map((r,i)=>{const a=el47('a');a.href='/'+r+'/';a.textContent=modules[i][lang][0];return a}));}}const tr50=translate;translate=function(){tr50();finish50();if(hoverIndex>=0)preview.alt=modules[hoverIndex][lang][0]};finish50();
+function finish50(){const es=lang==='es';const links=$('discovery').querySelector('.section-links');if(links){$('sendEmail').textContent=es?'Preparar correo ↗':'Prepare email ↗';$('sendWA').textContent=es?'Abrir WhatsApp ↗':'Open WhatsApp ↗'}const portfolio=document.querySelectorAll('.product48');portfolio.forEach(item=>{if(item.querySelector('.product50note'))return;const n=el47('p','product50note');n.textContent=es?'Presentación pública de la interfaz pendiente.':'Public interface preview pending.';item.lastElementChild.append(n)});if(served50){destinations.forEach((id,i)=>{const target=$(id);const copy=target.querySelector('.copy,.sceneCopy47');if(copy&&!copy.querySelector('.route50link')){const a=el47('a','route50link');a.href='/'+routes50[i]+'/';a.textContent=es?'Página de la división ↗':'Division page ↗';copy.append(a)}});updateFooterRoutes(es);}}const tr50=translate;translate=function(){tr50();finish50();if(hoverIndex>=0)preview.alt=modules[hoverIndex][lang][0]};finish50();
+
+
+// The HTML owns navigation. Translation must preserve every author-provided link.
+function updateFooterRoutes(spanish) {
+  const footer = document.querySelector('.footer50routes');
+  if (!footer) return;
+  footer.setAttribute('aria-label', spanish ? 'Divisiones tecnológicas' : 'Technology divisions');
+  const labels = new Map([
+    ['/products/fitness/', 'Gym management software'],
+    ['/insights/', 'Technical insights'],
+    ['/tools/', 'Free tools']
+  ]);
+  for (const link of footer.querySelectorAll('a[href]')) {
+    const path = link.getAttribute('href');
+    const index = routes50.findIndex(route => path === '/' + route + '/');
+    if (index >= 0) {
+      link.textContent = modules[index][spanish ? 'es' : 'en'][0];
+    } else if (labels.has(path)) {
+      if (!link.hasAttribute('data-original-label')) link.dataset.originalLabel = link.textContent;
+      link.textContent = spanish ? link.dataset.originalLabel : labels.get(path);
+    }
+  }
+}
