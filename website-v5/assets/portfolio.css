@@ -19,3 +19,11 @@
 
 .java51::before{content:"";position:absolute;inset:-24px;background:center/cover no-repeat url('/assets/portfolio/java-qa-wide.webp');filter:blur(28px) brightness(.4);pointer-events:none;}
 @media(max-aspect-ratio:1/1){.java51::before{background-image:url('/assets/portfolio/java-qa-portrait.webp');}}
+
+.dcProduct .fitnessGuide {margin:clamp(36px,6vw,80px) 0;max-width:54rem}
+.dcProduct .fitnessGuide h2 {font-size:clamp(28px,4vw,48px);letter-spacing:-.035em}
+.fitnessGuide details {border-bottom:1px solid #444;padding:1rem 0}
+.fitnessGuide summary {cursor:pointer;line-height:1.5;font-weight:500}
+.fitnessGuide summary::marker {color:#c6a575}
+.fitnessGuide summary:focus-visible {outline:2px solid #c6a575;outline-offset:5px}
+.fitnessGuide p {max-width:64ch;margin:.75rem 0 0}
