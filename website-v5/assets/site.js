@@ -103,10 +103,22 @@ let artEpoch50=0;const basePreview50=showPreview;showPreview=function(i){const c
 const project50=window.dotcomProject;window.dotcomProject=(panels,camera,stage,T,selected,phase)=>{project50(panels,camera,stage,T,selected,phase);if(!hero.classList.contains('artReady50')||selected!==hoverIndex)hero.classList.remove('beamReady45')};
 // Only on the served site: expose independent, static, crawlable division documents.
 const routes50=['engineering','security','intelligence','experience','products','research'];const served50=document.documentElement.dataset.production==='true';
-function finish50(){const es=lang==='es';const links=$('discovery').querySelector('.section-links');if(links){$('sendEmail').textContent=es?'Preparar correo ↗':'Prepare email ↗';$('sendWA').textContent=es?'Abrir WhatsApp ↗':'Open WhatsApp ↗'}const portfolio=document.querySelectorAll('.product48');portfolio.forEach(item=>{if(item.querySelector('.product50note'))return;const n=el47('p','product50note');n.textContent=es?'Presentación pública de la interfaz pendiente.':'Public interface preview pending.';item.lastElementChild.append(n)});if(served50){destinations.forEach((id,i)=>{const target=$(id);const copy=target.querySelector('.copy,.sceneCopy47');if(copy&&!copy.querySelector('.route50link')){const a=el47('a','route50link');a.href='/'+routes50[i]+'/';a.textContent=es?'Página de la división ↗':'Division page ↗';copy.append(a)}});updateFooterRoutes(es);}}const tr50=translate;translate=function(){tr50();finish50();if(hoverIndex>=0)preview.alt=modules[hoverIndex][lang][0]};finish50();
+function finish50(){const es=lang==='es';const links=$('discovery').querySelector('.section-links');if(links){$('sendEmail').textContent=es?'Preparar correo ↗':'Prepare email ↗';$('sendWA').textContent=es?'Abrir WhatsApp ↗':'Open WhatsApp ↗'}const portfolio=document.querySelectorAll('.product48');portfolio.forEach(item=>{if(item.querySelector('.product50note'))return;const n=el47('p','product50note');n.textContent=es?'Presentación pública de la interfaz pendiente.':'Public interface preview pending.';item.lastElementChild.append(n)});if(served50){destinations.forEach((id,i)=>{const target=$(id);const copy=target.querySelector('.copy,.sceneCopy47');if(copy&&!copy.querySelector('.route50link')){const a=el47('a','route50link');a.href='/'+routes50[i]+'/';a.textContent=es?'Página de la división ↗':'Division page ↗';copy.append(a)}});updateFooterRoutes(es);
+for (const link of document.querySelectorAll('.route50link')) {
+  localizeDivision(link, es);
+}}}const tr50=translate;translate=function(){tr50();finish50();if(hoverIndex>=0)preview.alt=modules[hoverIndex][lang][0]};finish50();
 
 
 // The HTML owns navigation. Translation must preserve every author-provided link.
+function localizeDivision(link, spanish) {
+  const path = link.dataset.originalPath || link.getAttribute('href');
+  if (['/products/', '/products/fitness/', '/insights/'].includes(path)) {
+    link.dataset.originalPath = path;
+    link.setAttribute('href', spanish ? path : '/en' + path);
+  }
+  return path;
+}
+
 function updateFooterRoutes(spanish) {
   const footer = document.querySelector('.footer50routes');
   if (!footer) return;
@@ -117,7 +129,7 @@ function updateFooterRoutes(spanish) {
     ['/tools/', 'Free tools']
   ]);
   for (const link of footer.querySelectorAll('a[href]')) {
-    const path = link.getAttribute('href');
+    const path = localizeDivision(link, spanish);
     const index = routes50.findIndex(route => path === '/' + route + '/');
     if (index >= 0) {
       link.textContent = modules[index][spanish ? 'es' : 'en'][0];
